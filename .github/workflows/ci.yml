@@ -1,5 +1,5 @@
 name: ML CI  
-run-name: "Exp 2: add CI pipeline"
+
 on:   
   push:     
     branches: [main]   
