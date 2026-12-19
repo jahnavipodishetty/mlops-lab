@@ -1,5 +1,5 @@
 name: ML CI  
-
+run-name: Build and Train - Run by @${{ github.Exp 2: add CI pipeline}}
 on:   
   push:     
     branches: [main]   
