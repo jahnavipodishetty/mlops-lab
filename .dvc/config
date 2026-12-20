@@ -1,6 +1,0 @@
-[core]
-    no_scm = True
-    remote = storage
-['remote "storage"']
-    url = s3://mlops-lab-bucket
-    endpointurl = http://localhost:8333
